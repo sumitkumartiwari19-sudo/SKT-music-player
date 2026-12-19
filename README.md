@@ -47,16 +47,58 @@ SKT Music Player plays the music already on your phone. It is offline-first, fas
 
 ## Screenshots
 
-<div align="center">
-<table>
-  <tr>
-    <td><img src="Screenshot_2026-07-11-09-13-43-00_f5db120ad8037f3fa6a63131d2a4b5cf.jpg" alt="Screenshot 1" width="190"></td>
-    <td><img src="Screenshot_2026-07-11-09-13-53-59_f5db120ad8037f3fa6a63131d2a4b5cf.jpg" alt="Screenshot 2" width="190"></td>
-    <td><img src="Screenshot_2026-07-11-09-14-12-33_f5db120ad8037f3fa6a63131d2a4b5cf.jpg" alt="Screenshot 3" width="190"></td>
-    <td><img src="Screenshot_2026-07-11-09-14-20-17_f5db120ad8037f3fa6a63131d2a4b5cf.jpg" alt="Screenshot 4" width="190"></td>
-  </tr>
-</table>
-</div>
+### Android
+
+<p>
+<a href="Screenshots/player1.jpg"><img src="Screenshots/player1.jpg" alt="Now Playing" width="32%"></a>
+<a href="Screenshots/lyric%20screen.jpg"><img src="Screenshots/lyric%20screen.jpg" alt="Word-Synced Lyrics" width="32%"></a>
+<a href="Screenshots/home.jpg"><img src="Screenshots/home.jpg" alt="Home" width="32%"></a>
+</p>
+
+<p>
+<a href="Screenshots/songs.jpg"><img src="Screenshots/songs.jpg" alt="Songs" width="32%"></a>
+<a href="Screenshots/library.jpg"><img src="Screenshots/library.jpg" alt="Library" width="32%"></a>
+<a href="Screenshots/next.jpg"><img src="Screenshots/next.jpg" alt="Up Next" width="32%"></a>
+</p>
+
+<details>
+<summary><b>Player Styles</b></summary>
+<br>
+
+<p>
+<a href="Screenshots/player2.jpg"><img src="Screenshots/player2.jpg" alt="Player" width="32%"></a>
+<a href="Screenshots/playersetting1.jpg"><img src="Screenshots/playersetting1.jpg" alt="Player Layout 1" width="32%"></a>
+<a href="Screenshots/playersetting2.jpg"><img src="Screenshots/playersetting2.jpg" alt="Player Layout 2" width="32%"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>Player Features &amp; Sheets</b></summary>
+<br>
+
+<p>
+<a href="Screenshots/3dot.jpg"><img src="Screenshots/3dot.jpg" alt="Song Menu" width="32%"></a>
+</p>
+
+</details>
+
+<details>
+<summary><b>Account, About &amp; Settings</b></summary>
+<br>
+
+<p>
+<a href="Screenshots/setting.jpg"><img src="Screenshots/setting.jpg" alt="Settings" width="32%"></a>
+<a href="Screenshots/player%20interface.jpg"><img src="Screenshots/player%20interface.jpg" alt="Player Interface Settings" width="32%"></a>
+<a href="Screenshots/lyrics.jpg"><img src="Screenshots/lyrics.jpg" alt="Lyrics Settings" width="32%"></a>
+</p>
+
+<p>
+<a href="Screenshots/about.jpg"><img src="Screenshots/about.jpg" alt="About" width="32%"></a>
+<a href="Screenshots/update.jpg"><img src="Screenshots/update.jpg" alt="Updates" width="32%"></a>
+</p>
+
+</details>
 
 ---
 
